@@ -1,0 +1,12 @@
+@font-face {
+    font-family: "Inter_One";
+    src: url(/fonts/Inter/static/Inter_24pt-Regular.ttf) format("truetype");
+    font-weight: 400;
+    font-style: normal;
+}
+@font-face {
+    font-family: "Helvetica";
+    src: url(../fonts/Inter/Helvetica/helvetica_regular.otf) format("truetype");
+    font-weight: 400;
+    font-style: normal;
+}
